@@ -1,0 +1,44 @@
+{
+  "updated": "2026-12-15",
+  "verdict": "VERIFIED",
+  "completed": [
+    "rog_discovery",
+    "runtime_download_hash_verified",
+    "model_download_hash_verified",
+    "local_inference_rtx4050",
+    "dashboard_chat_ui",
+    "unit_tests_20",
+    "acer1_package_built",
+    "wsl2_cuda_rpc_build",
+    "acer1_approval_confirmed_by_owner",
+    "distributed_inference_8b_60_40",
+    "distributed_inference_14b_70_30",
+    "acer1_autostart_watchdog",
+    "split_ratio_experiment_8b",
+    "split_default_updated_to_80_20"
+  ],
+  "blocked": {
+    "native_windows_rpc_runtime_on_rog": "Smart App Control; worked around by owner choice of WSL2 build",
+    "acer2_worker_not_listening": "ggml-rpc-server.exe not confirmed running on 192.168.0.213; ruled out firewall (local self-test also fails); root cause not yet found"
+  },
+  "failed": {
+    "model_30b": "attempted load preceded a hard restart of the coordinator laptop; cause unproven, not retried"
+  },
+  "not_tested": [
+    "two_worker_split",
+    "14b_split_ratio_sweep",
+    "batch_and_context_tuning",
+    "wired_ethernet_comparison"
+  ],
+  "paths_note": "relative to data; package is relative to the project",
+  "paths": {
+    "data": "%USERPROFILE%/distributed-ai-data",
+    "models": "models/Qwen3-8B-Q4_K_M.gguf, models/Qwen3-14B-Q4_K_M.gguf",
+    "package": "artifacts/acer-worker.zip"
+  },
+  "next": [
+    "diagnose acer2 worker not listening",
+    "14B-specific split sweep",
+    "batch size / context tuning pass"
+  ]
+}

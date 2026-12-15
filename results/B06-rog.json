@@ -1,0 +1,1 @@
+{"test_id": "B06-rog", "timestamp": "2026-12-11", "execution_mode": "ROG only (from the acceptance report)", "model": "Qwen3-4B-Q4_K_M.gguf", "gpu_peak": {}, "summary": {"generation_tps": {"median": 64.8, "min": 64.7, "max": 65.3}}, "errors": []}

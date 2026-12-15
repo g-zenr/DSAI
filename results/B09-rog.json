@@ -1,0 +1,1 @@
+{"test_id": "B09-rog", "timestamp": "2026-12-11", "execution_mode": "ROG only, spilled past dedicated memory (single run)", "model": "Qwen3-8B-Q6_K.gguf", "gpu_peak": {"used_mib": 5755}, "summary": {"ttft_ms": {"median": 807}, "latency_ms": {"median": 119202}, "generation_tps": {"median": 4.6}}, "errors": []}

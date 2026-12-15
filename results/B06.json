@@ -1,0 +1,22 @@
+{
+  "test_id": "B06",
+  "timestamp": "2026-12-11",
+  "execution_mode": "distributed 60:40 (WSL2 CUDA + Acer RPC)",
+  "model": "Qwen3-4B-Q4_K_M.gguf",
+  "load_ms": 123000,
+  "model_buffers_mib": {"CUDA0_rtx4050": 1313.38, "RPC0_acer": 1062.53, "CPU_mapped": 304.28},
+  "gpu_peak": {},
+  "runs": [
+    {"generation_tps": 1.8, "prompt_ms": 263.5, "generation_ms": 23184.2},
+    {"generation_tps": 1.9, "prompt_ms": 5172.6, "generation_ms": 21736.1},
+    {"generation_tps": 3.4, "prompt_ms": 9180.7, "generation_ms": 12229.0},
+    {"generation_tps": 2.4, "prompt_ms": 321.0, "generation_ms": 17225.0},
+    {"generation_tps": 0.6, "prompt_ms": 500.4, "generation_ms": 69330.8}
+  ],
+  "summary": {
+    "ttft_ms": null,
+    "latency_ms": {"median": 23448, "min": 17546, "max": 69831},
+    "generation_tps": {"median": 1.9, "min": 0.6, "max": 3.4}
+  },
+  "errors": []
+}

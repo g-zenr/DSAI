@@ -1,0 +1,97 @@
+{
+  "test_id": "B01",
+  "timestamp": "2026-12-10T15:34:23.688549+00:00",
+  "execution_mode": "local",
+  "runtime_dir": "C:\\Users\\renzr\\AppData\\Local\\Programs\\Ollama\\lib\\ollama",
+  "model": "Qwen3-4B-Q4_K_M.gguf",
+  "model_sha256": "7485fe6f11af29433bc51cab58009521f205840f5b4ae3a32fa7f92e8534fdf5",
+  "context": 1024,
+  "max_tokens": 128,
+  "prompt": "Explain distributed artificial intelligence in three short sentences.",
+  "devices": [
+    "CUDA0"
+  ],
+  "load_ms": 9132,
+  "gpu_idle": [
+    {
+      "name": "NVIDIA GeForce RTX 4050 Laptop GPU",
+      "driver": "621.01",
+      "total_mib": 6141,
+      "used_mib": 268,
+      "free_mib": 5653,
+      "util_pct": 0,
+      "temp_c": 49
+    }
+  ],
+  "gpu_peak": {
+    "used_mib": 2959,
+    "util_pct": 96,
+    "temp_c": 62
+  },
+  "summary": {
+    "ttft_ms": {
+      "median": 27.0,
+      "min": 23.5,
+      "max": 55.1
+    },
+    "latency_ms": {
+      "median": 699.6,
+      "min": 693.9,
+      "max": 734.8
+    },
+    "prompt_tps": {
+      "median": 1027.0,
+      "min": 944.9,
+      "max": 1068.7
+    },
+    "generation_tps": {
+      "median": 62.5,
+      "min": 61.8,
+      "max": 63.0
+    }
+  },
+  "errors": [],
+  "outputs_identical": true,
+  "runs": [
+    {
+      "text": "Distributed artificial intelligence involves multiple AI systems working together to solve complex problems. It uses communication and coordination between autonomous agents to achieve common goals. This approach enhances scalability, resilience, and adaptability in AI applications.",
+      "ttft_ms": 55.1,
+      "latency_ms": 734.8,
+      "prompt_tps": 944.9360020616786,
+      "generation_tps": 61.80924489705818,
+      "generated_tokens": 43
+    },
+    {
+      "text": "Distributed artificial intelligence involves multiple AI systems working together to solve complex problems. It uses communication and coordination between autonomous agents to achieve common goals. This approach enhances scalability, resilience, and adaptability in AI applications.",
+      "ttft_ms": 27.0,
+      "latency_ms": 693.9,
+      "prompt_tps": 959.3162691318188,
+      "generation_tps": 62.96285191736876,
+      "generated_tokens": 43
+    },
+    {
+      "text": "Distributed artificial intelligence involves multiple AI systems working together to solve complex problems. It uses communication and coordination between autonomous agents to achieve common goals. This approach enhances scalability, resilience, and adaptability in AI applications.",
+      "ttft_ms": 23.5,
+      "latency_ms": 699.6,
+      "prompt_tps": 1068.7393733300946,
+      "generation_tps": 62.18353024784579,
+      "generated_tokens": 43
+    },
+    {
+      "text": "Distributed artificial intelligence involves multiple AI systems working together to solve complex problems. It uses communication and coordination between autonomous agents to achieve common goals. This approach enhances scalability, resilience, and adaptability in AI applications.",
+      "ttft_ms": 25.7,
+      "latency_ms": 697.9,
+      "prompt_tps": 1026.9816076930258,
+      "generation_tps": 62.480381903896244,
+      "generated_tokens": 43
+    },
+    {
+      "text": "Distributed artificial intelligence involves multiple AI systems working together to solve complex problems. It uses communication and coordination between autonomous agents to achieve common goals. This approach enhances scalability, resilience, and adaptability in AI applications.",
+      "ttft_ms": 43.3,
+      "latency_ms": 713.2,
+      "prompt_tps": 1050.8215513947268,
+      "generation_tps": 62.7212979127248,
+      "generated_tokens": 43
+    }
+  ]
+}

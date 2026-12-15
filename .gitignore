@@ -1,0 +1,8 @@
+.env
+.venv/
+logs/
+artifacts/
+__pycache__/
+*.gguf
+.pytest_cache/
+*.pyc

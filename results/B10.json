@@ -1,0 +1,1 @@
+{"test_id": "B10", "timestamp": "2026-12-11", "execution_mode": "both laptops 70:30 (two runs)", "model": "Qwen3-14B-Q4_K_M.gguf", "gpu_peak": {"used_mib": 5699}, "summary": {"ttft_ms": {"median": 5410}, "latency_ms": {"median": 61501}, "generation_tps": {"median": 4.7, "min": 4.4, "max": 4.9}}, "errors": []}

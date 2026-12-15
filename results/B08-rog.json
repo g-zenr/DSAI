@@ -1,0 +1,1 @@
+{"test_id": "B08-rog", "timestamp": "2026-12-11", "execution_mode": "ROG only (single run)", "model": "Qwen3-8B-Q4_K_M.gguf", "gpu_peak": {"used_mib": 5256}, "summary": {"ttft_ms": {"median": 477}, "latency_ms": {"median": 14832}, "generation_tps": {"median": 36.9}}, "errors": []}

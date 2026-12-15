@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Distributed AI</title><link rel="stylesheet" href="/styles.css"></head>
+<body>
+<header>
+  <div><h1>Distributed AI</h1><p class="sub">One model, shared by two laptops</p></div>
+  <div id="chips"></div>
+</header>
+<nav><button type="button" data-view="chat" class="on">Chat</button><button type="button" data-view="hood">Under the hood</button></nav>
+
+<main id="chat">
+  <section class="talk">
+    <div id="messages">
+      <div id="empty"><h2>Ask something</h2><p>Follow-up questions work: the model remembers this chat.</p>
+        <div id="examples"><button type="button">What is AI?</button><button type="button">Explain how two laptops can share one AI model.</button><button type="button">Give three uses of AI in an office.</button></div></div>
+    </div>
+    <form id="form">
+      <textarea id="prompt" rows="2" placeholder="Type your question. Enter sends, Shift+Enter makes a new line."></textarea>
+      <div class="bar">
+        <label>Length <select id="length"><option value="short">Short</option><option value="medium">Medium</option><option value="full">Full</option></select></label>
+        <button type="button" id="new">New chat</button>
+        <span class="grow"></span>
+        <button type="button" id="stop" hidden>Stop</button>
+        <button id="submit" class="primary">Send</button>
+      </div>
+    </form>
+  </section>
+  <aside>
+    <h2>The two laptops</h2>
+    <div id="nodes"></div>
+    <h2>Who runs which layers</h2>
+    <div id="layers"></div>
+    <p id="layertext"></p>
+    <h2>This session</h2>
+    <p id="count">No questions yet.</p>
+  </aside>
+</main>
+
+<main id="hood" hidden>
+  <h2>Connection</h2>
+  <p id="overview">Loading…</p>
+  <h2>Tokens per laptop</h2>
+  <p>Every token passes through both laptops. They work in turns, so both show the speed of the pair, not of either laptop alone.</p>
+  <table><thead><tr><th>Laptop</th><th>Layers it runs</th><th>Share of layers</th><th>Tokens/s, last answer</th><th>Tokens handled, last answer</th><th>Since page opened</th></tr></thead><tbody id="devices"></tbody></table>
+  <h2>One laptop or two? Saved measurements</h2>
+  <p>Tokens per second, higher is faster. Different prompts and run counts, so read these as rough.</p>
+  <table><thead><tr><th>Model</th><th>ROG alone</th><th>ROG + Acer</th><th>Result</th></tr></thead><tbody id="compare"></tbody></table>
+  <h2>Your questions</h2>
+  <button type="button" id="csv">Download as CSV</button>
+  <table><thead><tr><th>Time</th><th>Mode</th><th>Question</th><th>Prompt tokens</th><th>Answer tokens</th><th>Total tokens</th><th>First word ms</th><th>Tokens/s</th><th>Total ms</th><th>Ping ms</th></tr></thead><tbody id="runs"></tbody></table>
+  <details><summary>Memory used on each laptop (MiB)</summary>
+  <table><thead><tr><th>Where</th><th>Model weights</th><th>KV cache</th><th>Compute buffer</th></tr></thead><tbody id="alloc"></tbody></table></details>
+  <details><summary>All saved test results</summary>
+  <table><thead><tr><th>Test</th><th>Mode</th><th>Model</th><th>First word ms</th><th>Tokens/s</th><th>Total ms</th><th>Peak VRAM MiB</th><th>Errors</th></tr></thead><tbody id="results"></tbody></table></details>
+  <details><summary>Logs</summary>
+  <select id="level"><option value="">All levels</option><option>DEBUG</option><option>INFO</option><option>WARNING</option><option>ERROR</option></select>
+  <pre id="logs"></pre></details>
+</main>
+<script src="/app.js"></script>
+</body></html>
