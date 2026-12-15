@@ -4,10 +4,21 @@ One LLM, split across two laptops' GPUs with [llama.cpp](https://github.com/ggml
 (layer-parallel split, not load balancing — every token is computed by both machines in sequence).
 
 **Current status: working.** A Qwen3-8B model answers chat prompts split across a coordinator laptop
-("ROG", RTX 4050) and one worker laptop ("Acer", RTX 2050), reaching **~14 tok/s at an 80/20 layer split**
-— see [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) for how, and [docs/EXPERIMENTS.md](docs/EXPERIMENTS.md) for
-the benchmark that found that split. Earlier, superseded reports are kept in `docs/` for history; the two
-documents above are the current source of truth.
+("ROG", RTX 4050) and one worker laptop ("Acer", RTX 2050), reaching **~14 tok/s at an 80/20 layer split**.
+
+**Full documentation is in [docs/](docs/README.md)** — start with its index. The essentials:
+
+| If you want to… | Read |
+|---|---|
+| Understand how it works | [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) |
+| Build it from scratch | [docs/SETUP_GUIDE.md](docs/SETUP_GUIDE.md) |
+| Set up / run the worker laptop | [docs/WORKER_GUIDE.md](docs/WORKER_GUIDE.md) |
+| Look up a script's flags | [docs/SCRIPTS_REFERENCE.md](docs/SCRIPTS_REFERENCE.md) |
+| Fix something that broke | [docs/TROUBLESHOOTING.md](docs/TROUBLESHOOTING.md) |
+| See the performance findings | [docs/EXPERIMENTS.md](docs/EXPERIMENTS.md) |
+| Read the code module-by-module | [docs/CODE_REFERENCE.md](docs/CODE_REFERENCE.md) |
+| Add more workers | [docs/SCALING.md](docs/SCALING.md) |
+| Look up a term | [docs/GLOSSARY.md](docs/GLOSSARY.md) |
 
 ## Quickstart (coordinator laptop, PowerShell, inside this folder)
 

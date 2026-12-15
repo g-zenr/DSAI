@@ -1,4 +1,8 @@
 """Loopback-only dashboard. Run: python -m coordinator.main"""
+import common.clients
+import common.http_session
+import common.transport
+import common.session
 import json
 import platform
 from datetime import datetime, timezone
